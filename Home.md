@@ -1,5 +1,3 @@
-#Welcome to the Minecraft-staircase wiki!
-
 Список статей:
 * [Minecraft staircase](https://github.com/Sokolmish/Minecraft-staircase/wiki/Minecraft-staircase)
 * [О программе](https://github.com/Sokolmish/Minecraft-staircase/wiki/%D0%9E-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B5)
